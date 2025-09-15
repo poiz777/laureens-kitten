@@ -1,0 +1,106 @@
+@use 'sass:color';
+@use "sass:map";
+@use "sass:meta";
+
+@use 'theme-1' as *;
+@use 'theme-2' as *;
+@use 'theme-3' as *;
+@use '../themes/theme-dark' as *;
+
+
+/*@import 'theme-1';
+@import 'theme-2';
+@import 'theme-3';*/
+
+
+/*
+lighten() is deprecated. Suggestions:
+
+color.scale($color, $lightness: 27.4193548387%)
+color.adjust($color, $lightness: 20%)
+
+@import 'stylesheet.scss'
+to this:
+
+// https://github.com/nolimits4web/swiper/issues/7771
+@use 'stylesheet.scss' as *;
+// or `@use 'stylesheet.scss' as stylesheet;`
+// which can then be used like `font-size: stylesheet.$font-size;`
+
+
+Automatic Migration -- https://sass-lang.com/documentation/breaking-changes/import/#automatic-migration
+You can use the Sass migrator to automatically update your stylesheets to use the module system.
+
+$ npm install -g sass-migrator
+$ sass-migrator module --migrate-deps your-entrypoint.scss
+If you want to migrate away from global built-in functions,
+but aren’t yet ready to fully migrate your @import rules, you can pass
+the --built-in-only flag to migrate the functions while leaving @import rules as-is.
+*/
+@mixin csThemeable($theme-name, $theme-map) {
+  .#{$theme-name} { // .#{} -- STRING INTERPOLATION IN SASS
+    .container {
+      position: relative;
+      .left, .right {
+        font-size: 2rem;
+      }
+    }
+
+    // WHAT DOES `@debug` DO?
+    // @debug map.get($config, a, b, c); // d
+    .container .right {
+      position: relative
+    }
+
+    .button {
+      border: 0;
+      border-radius: 10px;
+      bottom: 10px;
+      cursor: pointer;
+      font-size: 1rem;
+      font-weight: bold;
+      padding: 1em 2em;
+      position: absolute;
+      right: 10px;
+    }
+
+    // Loop through each of the keys (sections)
+    @each $section, $map in $theme-map {
+      @if ($section == container) {
+        .container {
+          background-color: map.get($map, bg); // map-get($map, bg);
+          border: 1px solid map.get($map, border-color); // map-get($map, border-color);
+          display: flex;
+          height: 500px;
+          justify-content: space-between;
+          margin: 0 auto;
+          padding: 1em;
+          width: 50%;
+        }
+      } @else {
+        .#{$section} {
+          background-color:  map.get($map, bg); //map-get($map, bg);
+          color: map.get($map, color); // map-get($map, color);
+
+          @if ($section != button) {
+            height: map.get($map, height); // map-get($map, height);
+            width: map.get($map, width); // map-get($map, width);
+          } @else {
+            &:hover {
+              background-color: color.adjust(map.get($map, bg), $lightness: 20%); //lighten(map-get($map, bg), 20%);
+            }
+          }
+        }
+      }
+    }
+  }
+}
+
+
+
+@include csThemeable(theme-1, $theme-1);
+@include csThemeable(theme-2, $theme-2);
+@include csThemeable(theme-3, $theme-3);
+
+
+

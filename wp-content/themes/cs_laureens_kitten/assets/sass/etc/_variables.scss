@@ -1,0 +1,56 @@
+@use 'sass:color' as c;
+
+// COLORS:
+$csWhite: #FFFFFF;
+$darkBlue1: #041851;
+$csRed1: #CE0000;
+$csDarkRed: #250000;
+$csRed2: #FF0000;
+$lightGray1: #afafaf;
+$csBlack1: #111111;
+$lightGray2: #7d7d7d;
+$darkGray1: #2d2d2d;
+$csYellowLight: #fffcd5;
+$lightBlue1: #CFDBFF;
+$lightCyan1: #83D9FE;
+$lightCyan2: #38BDf6;
+$whiteBlue1: #C7E7FF;
+$lightBlue: rgb(173, 216, 230);
+$fadedBlue1: rgb(53, 61, 82);
+$csDeepBlue: #000821;
+$csDeepBlue: #000821;
+$antiqueWhite: #FAEBD7;
+$headerBlueBG: #05081D;
+$dark-milk-border-color: #dac4af;
+$cs-blue: #77c5e9;
+$cs-red: #e94e77;
+$cs-yellow: #f6f7d4;
+$cs-green: #7bdff2;
+$cs-purple: #8367b7;
+$cs-orange: #ffb74d;
+$cs-pink: #f48fb1;
+$cs-gray: #121212;
+$cs-black: rgb(0, 0, 0);
+$cs-white: rgb(255, 255, 255);
+
+// MEASURES:
+$headerHeight: 62px;
+$maxScreenWidth: 57.48494388481454vw; // 1280px; 57.48494388481454VW
+$screen-width-medium: 1150px;
+$screen-width-small: 480px;
+$screen-width-default: 1280px; // 1150px;
+$half_screen_width: 480px;
+$header-height: 80px;
+$header-height-mobile: 44px;
+
+
+// FONTS & TYPOGRAPHY:
+$font-family-default: "Helvetica Neue", Helvetica, Arial, sans-serif; //"Open Sans Condensed", sans-serif;
+$font-family-alternative: "trebuchet ms", verdana, tahoma, sans-serif;
+
+$font-size-default: 16px;
+$font-size-navigation: 22px;
+$font-size-sub-link: 18px;
+
+
+

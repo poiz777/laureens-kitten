@@ -1,0 +1,25 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "pizzle/demo",
+  "version": "0.1.0",
+  "title": "Demo",
+  "category": "widgets",
+  "icon": "admin-media",
+  "description": "Demo Block for Learning Purposes....",
+  "example": {},
+  "supports": {
+    "html": false
+  },
+  "attributes": {
+    "showInFE": {
+      "type": "boolean",
+      "default": true
+    }
+  },
+  "textdomain": "pizzle",
+  "editorScript": "file:./index.js",
+  "editorStyle": "file:./index.css",
+  "style": "file:./style-index.css",
+  "viewScript": "file:./view.js"
+}

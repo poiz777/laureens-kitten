@@ -1,0 +1,31 @@
+@use './variables' as *;
+
+
+@mixin centralize() {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+@function isInt($n) {
+  @return round($n) == $n;
+}
+
+@mixin respond-to($media) {
+  @if $media == small-screens {
+    @media screen and (max-width: $screen-width-small) {
+      @content;
+    }
+  } @else if $media == medium-screens {
+    @media screen and (max-width: $screen-width-medium) {
+      @content;
+    }
+  } @else if $media == big-screens {
+    @media screen and (max-width: $screen-width-default) {
+      @content;
+    }
+  }@else if isInt($media) {
+    @media screen and (max-width: #{$media}px) {
+      @content;
+    }
+  }
+}

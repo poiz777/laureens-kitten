@@ -1,0 +1,87 @@
+/*------------------
+Frontend related CSS
+------------------*/
+.cs-outer-wrapper {
+	position: relative;
+	width: 100%;
+	padding: 0;
+	margin: 0;
+}
+
+.cs-inner-wrapper {
+	width: 100%;
+	padding: 0;
+	margin: 0; /*display: flex; flex: 1 1 30%; gap: 3.333%;flex-wrap: wrap;*/
+	display: grid;
+	grid-template-columns: repeat(4, 1fr);
+	gap: 1.5rem;
+}
+
+.cs-pix-wrapper {
+	width: 100%;
+}
+
+.cs-pix {
+	width: 100%;
+	height: auto;
+	object-fit: cover;
+	display: block;
+	cursor: pointer;
+}
+
+
+@media screen and (max-width: 840px) {
+	.cs-inner-wrapper {
+		display: grid;
+		grid-template-columns: repeat(3, 1fr);
+		gap: 1.5rem;
+	}
+
+	.cs-pix-wrapper {
+		width: 100%;
+	}
+
+	.cs-pix {
+		width: 100%;
+		height: auto;
+		object-fit: cover;
+		display: block;
+		cursor: pointer;
+	}
+}
+
+/* Mobile */
+
+@media screen and (max-width: 736px) {
+	.cs-inner-wrapper {
+		display: grid;
+		grid-template-columns: repeat(2, 1fr);
+		gap: 1.5rem;
+	}
+}
+
+/* Mobile (Portrait) */
+
+@media screen and (max-width: 480px) {
+	./*cs-inner-wrapper {
+		width: 100%;
+		padding: 0;
+		margin: 0;
+		display: block;
+		margin-bottom: 0.75rem;
+	}*/
+	.cs-inner-wrapper {
+		display: grid;
+		grid-template-columns: repeat(2, 1fr);
+		gap: 1.5rem;
+	}
+	.cs-pix-wrapper {
+		/*width: 100%;
+		margin-bottom: 1.5rem;*/
+	}
+
+	.cs-page-title {
+		font-size: 1.25rem !important;
+		font-weight: 700;
+	}
+}

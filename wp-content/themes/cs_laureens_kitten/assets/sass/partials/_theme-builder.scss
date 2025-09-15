@@ -1,0 +1,42 @@
+@use 'sass:meta';
+@use 'sass:map';
+@use 'sass:string';
+@use '../etc/variables' as v;
+
+
+@function containsNestedMap($mapKeysList, $mapValuesList, $map) {
+  @each $item in $mapValuesList {
+    @if meta.type-of($item) == map {
+      @debug $item, 'Contains Map...';
+      @return true;
+    }
+  }
+  @return false;
+}
+
+@mixin recursiveThemeGen($themeDef) {
+  @each $className, $definition in $themeDef {
+    @if meta.type-of($definition) == map {
+      // @debug 'Whoops! We got map for ...', $className, ' ==> ' $definition, ;
+      $selectors: (
+              'border-color', 'border-top-color', 'border-right-color', 'border-left-color', 'border-bottom-color',
+              'background-color', 'background-image', 'color', 'fill', 'fill-opacity', 'text-shadow', 'box-shadow', 'filter',
+              'font-family', 'font-size', 'font-weight', 'font-size', 'border-width',
+      );
+
+      $prefix: "";
+      @if(string.index($className, '&:') == null and string.index($className, '&.') == null){
+        $prefix: ".";
+      }
+      #{$prefix}#{$className}{
+        @each $selector in $selectors {
+          @if map.get($definition, $selector)  {
+            #{$selector}: map.get($definition, $selector);
+          }
+        }
+        @include recursiveThemeGen($definition);
+      }
+    }
+  }
+}
+

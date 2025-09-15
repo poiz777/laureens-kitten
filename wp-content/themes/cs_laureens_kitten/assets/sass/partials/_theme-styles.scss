@@ -1,0 +1,28 @@
+@use "partials/_themeable.scss" as *;
+@use "themes/_theme-dark.scss" as *;
+
+.theme-switcher-box{
+  width: 50%;
+  display: flex;
+  margin: 0 auto;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0;
+  box-sizing: border-box;
+
+  .theme-btn{
+    display: inline-flex;
+    background-color: lightyellow;
+    padding: 1rem;
+    box-sizing: border-box;
+    cursor: pointer;
+    margin-bottom: 0.5rem;
+
+    &-2{
+      background-color: #0dcaf0;
+    }
+    &-3{
+      background-color: #6f42c1;
+    }
+  }
+}

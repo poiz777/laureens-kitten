@@ -1,0 +1,25 @@
+
+// -- THEME-1 MAP:
+$theme-3: (
+        container: (
+                bg: #e49fff,
+                color: #000,
+                border-color: #0b1f6e
+        ),
+        left: (
+                bg: #d682fa,
+                color: #fff,
+                height: 100%,
+                width: 69%
+        ),
+        right: (
+                bg: #aa4dd3,
+                color: #fff,
+                height: 100%,
+                width: 29%
+        ),
+        button: (
+                bg: #5b1377,
+                color: #fff
+        )
+);

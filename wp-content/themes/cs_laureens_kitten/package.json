@@ -1,0 +1,17 @@
+{
+  "name": "cs_kitty",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "sass:gen": "sass --watch --update --poll --style=expanded /Users/poiz/web_stack/htdocs/laureens-cats-wp.dvp/wp-content/themes/cs_laureens_kitten/assets/sass:/Users/poiz/web_stack/htdocs/laureens-cats-wp.dvp/wp-content/themes/cs_laureens_kitten/assets/css"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "sass": "^1.92.0"
+  }
+}

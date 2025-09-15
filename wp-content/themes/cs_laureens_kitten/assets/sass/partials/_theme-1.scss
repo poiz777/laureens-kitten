@@ -1,0 +1,27 @@
+// -- THEME-1 MAP:
+// TO LOOP THROUGH THE MAPS & SUB-MAPS, USE: `@each $section, $map in $theme-1`
+// TO ACCESS THE PROPERTIES OF EACH MAP, USE: `map-get($map, bg)`
+$theme-1: (
+        container: (
+                bg: #e4ada7,
+                color: #000,
+                border-color: #000
+        ),
+        left: (
+                bg: #d88880,
+                color: #fff,
+                height: 100%,
+                width: 69%
+        ),
+        right: (
+                bg: #cc6359,
+                color: #fff,
+                height: 100%,
+                width: 29%
+        ),
+        button: (
+                bg: #481b16,
+                color: #fff
+        )
+);
+

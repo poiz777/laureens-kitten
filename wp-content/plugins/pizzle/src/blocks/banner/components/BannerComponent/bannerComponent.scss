@@ -1,0 +1,32 @@
+.cs-banner-inner-box{
+	display: flex;
+	width: 100%;
+
+	.cs-banner-inner--left {
+		width: 5%;
+		display: flex;
+		align-self: center;
+		justify-content: center;
+		align-items: center;
+		transform: scale(-1);
+	}
+
+	.cs-banner-inner--right {
+		width: 5%;
+		display: flex;
+		align-self: center;
+		justify-content: center;
+	}
+
+	.cs-banner-inner--center {
+		width: 90%;
+		text-align: center;
+	}
+	.cs-inner-text--centered {
+		display: flex;
+		margin: 0 auto;
+		font-size: 3rem;
+		align-items: center;
+		justify-content: center;
+	}
+}

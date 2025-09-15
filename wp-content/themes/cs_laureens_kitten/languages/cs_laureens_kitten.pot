@@ -1,0 +1,34 @@
+# Copyright (C) 2025 Duplicator
+# This file is distributed under the GPLv2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: CS Laureen's Kitten\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/duplicator/\n"
+"Last-Translator: John Turner <john@duplicator.com>\n"
+"Language-Team: Duplicator <support@duplicator.com>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2025-07-14T10:19:53+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: csk\n"
+
+#. Plugin Name of the plugin
+#. Author of the plugin
+#: duplicator.php
+#: src/Views/DashboardWidget.php:46
+#: template/mail/email_summary.php:28
+msgid "CS Laureen's Kitten"
+msgstr ""
+
+#. Plugin URI of the plugin
+#. Author URI of the plugin
+#: duplicator.php
+msgid "Entdecke unsere Katzenfreunde"
+msgstr ""
+
+#: assets/js/duplicator/dup.util.php:21
+msgid "Kontaktieren Sie uns"
+msgstr ""
+

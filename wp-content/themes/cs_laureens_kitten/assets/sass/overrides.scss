@@ -1,0 +1,427 @@
+h1.logo-title {
+    color: #d2d2d2; // #fbcbac;
+}
+
+.navigation.post-navigation .nav-links{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.navigation.post-navigation .nav-links a {
+    text-decoration: none;
+    border-bottom: none;
+    /* dotted 1px;*/
+}
+
+.navigation.post-navigation .nav-links a:hover {
+    border-bottom: dotted 1px;
+}
+
+.thumbnail-bg-box{
+    width: 100%;
+    height: 333px;
+    background-repeat: no-repeat;
+    background-position: center center;
+    background-size: cover;
+    border-radius: 0.35rem;
+    /*border: double 6px lightgray;*/
+    /*box-shadow: 0px 0px 2px 4px gray;*/
+    box-shadow: 0px 0px 4px 3px rgba(0, 0, 0, 0.15);
+    margin-bottom: 1rem;
+}
+.no-display {
+    display: none;
+}
+
+.breed-heading {
+    font-size: 1.75em;
+    letter-spacing: -0.025em;
+    background: #ededed;
+    text-align: left;
+    padding: 0 1rem;
+    border-top: dotted 1px gray;
+    border-bottom: dotted 1px
+}
+
+.search-box{
+    margin-bottom: 1rem;
+    display: none;
+}
+/**************************DELETE THESE BELOW**************************/
+/**********************************************************************/
+.search-box form{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: relative;
+    width: 80vw;
+    margin: 0 auto;
+}
+.search-box .search-form .search-label{
+    display: block;
+    width: 100%;
+}
+.search-box .search-form .search-label .search-field{
+    display: block;
+    width: 100%;
+    box-sizing: border-box;
+    padding-right: 9rem;
+
+}
+.search-box .search-form .search-btn{
+    position: absolute;
+    top: 0;
+    right: 0;
+    z-index: 2;
+}
+/**********************************************************************/
+
+
+
+
+.search-box .wp-block-search{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: relative;
+    width: 80vw;
+    margin: 0 auto;
+}
+
+.search-box .wp-block-search .wp-block-search__label{
+    display: none;
+}
+
+.search-box .wp-block-search .wp-block-search__inside-wrapper{
+}
+
+.search-box .wp-block-search .wp-block-search__inside-wrapper .wp-block-search__input{
+    display: block;
+    width: 100%;
+    box-sizing: border-box;
+    padding-right: 9rem;
+    height: 50px;
+    color: rgba(202, 114, 67, 1);
+    border-color: rgba(202, 114, 67, 0.4);
+    outline: none;
+}
+
+.search-box .wp-block-search .wp-block-search__inside-wrapper .wp-block-search__input:focus{
+    outline: rgba(202, 114, 67, 1);
+    border-color: rgba(202, 114, 67, 1);
+}
+.search-box .wp-block-search .wp-block-search__inside-wrapper .wp-block-search__button{
+    position: absolute;
+    top: 0;
+    right: 0;
+    height: 50px;
+    z-index: 2;
+    font-weight: normal;
+    font-size: 1rem;
+    /*background-color: #ca7243 !important;
+    font-size: 1rem !important;
+    font-weight: normal;*/
+}
+
+.search-lbl-box{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.search-lbl-box__icon{
+    font-size: 1.2rem;
+}
+
+.search-lbl-box__text{
+    margin-left: 0.5rem;
+}
+
+.cs-styled-heading__content{
+    font-size: 5rem;
+    line-height: 1;
+    color: #704121; /*#ca7243*/
+}
+
+.cs-fp{
+    display: block;
+    padding: 0 18rem;
+    text-align: center;
+    /* color: #704121 /*#ca7243*/
+}
+
+.cs-banner-inner-box{
+    display: flex;
+    width: 55vw;
+}
+
+
+
+.cs-banner-inner-box .cs-banner-inner--left {
+    width: 5vw;
+    display: flex;
+    align-items: center;
+    transform:scale(-1);
+}
+
+.cs-banner-inner-box .cs-banner-inner--left svg{
+    width: 125px;
+    height: 125px;
+    fill: white;
+}
+
+.cs-banner-inner-box .cs-banner-inner--left svg path{
+    fill: white;
+}
+
+.cs-banner-inner-box .cs-banner-inner--center{
+    width:45vw;
+}
+
+
+.cs-banner-inner-box .cs-banner-inner--right{
+    width: 5vw;
+    display: flex;
+    align-items: center;
+}
+
+.cs-banner-inner-box .cs-banner-inner--right svg{
+    width: 125px;
+    height: 125px;
+    fill: white;
+}
+
+.cs-banner-inner-box .cs-banner-inner--right svg path{
+    fill: white;
+}
+
+.cs-inner-text--centered{
+    display: flex;
+    margin: 0 auto;
+    font-size: 3rem;
+    align-items: center;
+    justify-content: center;
+}
+
+.cs-main-content-box{
+    display: block;
+    width: 100%;
+    line-height: 1.5;
+    font-size: 1.5rem;
+
+}
+.cs-main-content-box{
+
+}
+
+.cs-main-content-box .cs-banner-inner-box{
+    display: flex;
+    width:100%;
+}
+
+
+
+.cs-main-content-box .cs-banner-inner--center{
+    width:100%;
+    line-height:1.03;
+    font-size: 1.5rem;
+}
+.cs-main-content-box .cs-banner-inner--center.cs-inner-text--centered {
+    display: block;
+    margin: 0;
+    font-size: 1.5rem;
+    align-items: inherit;
+    text-align: left;
+    line-height: 1.25;
+    color: #727272; // #704121;
+    /* justify-content: center; */
+}
+
+.cs-page-title {
+    font-size: 3rem;
+    font-weight: 100;
+    letter-spacing: 3px;
+    border-bottom: dotted 1px #454545;
+    border-top: dotted 1px #454545;
+    background-color: #4545451f;
+    color: #ffffff;
+    padding-left: 1.5rem;
+    text-transform: uppercase;
+}
+.cs-main-content-box .cs-fp{
+    display: block;
+    padding: 0 !important;
+    text-align: left !important;
+    /* color: #704121 /*#ca7243; */
+}
+
+
+
+@media screen and (max-width: 840px) {
+
+    .breed-heading {
+        font-size: 1.75em;
+        letter-spacing: -0.025em;
+        background: #ededed;
+        text-align: center;
+        border-top: dotted 1px gray;
+        border-bottom: dotted 1px
+    }
+
+    .cs-styled-heading__content{
+        font-size: 2rem;
+        line-height: 1;
+        color: #704121 /*#ca7243*/
+    }
+
+    .cs-fp{
+        display: block;
+        padding: 0 0;
+        text-align: center;
+        font-size: 1.35rem;
+        line-height: 1.25;
+        /* color: #704121 /*#ca7243*/
+    }
+
+    .cs-banner-inner-box .cs-banner-inner--center {
+        width: 88vw;
+        font-size: 2rem;
+        line-height: 0.9;
+    }
+
+    .cs-banner-inner-box .cs-banner-inner--center {
+        width: 88vw;
+    }
+    .cs-inner-text--centered {;
+        margin: 0 auto;
+        font-size: 2rem;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .cs-banner-inner-box .cs-banner-inner--left svg,
+    .cs-banner-inner-box .cs-banner-inner--right svg {
+        width: 75px;
+        height: 75px;
+        fill: white;
+    }
+    .cs-banner-inner-box .cs-banner-inner--left svg {
+    }
+    .cs-page-title {
+        font-size: 1.5rem;
+        font-weight: 700;
+        /*letter-spacing: 3px;
+        border-bottom: dotted 1px #704121;
+        border-top: dotted 1px #704121;
+        background-color: #7041211f;
+        color: #704121;
+        padding-left: 1.5rem;
+        text-transform: uppercase;*/
+    }
+    .cs-page-title p,
+    .cs-main-content-box p{
+        font-size: 1.25rem;
+        font-weight: 400;
+    }
+}
+
+@media screen and (max-width: 480px) {
+
+    .breed-heading {
+        font-size: 1.75em;
+        letter-spacing: -0.025em;
+        background: #ededed;
+        text-align: center;
+        border-top: dotted 1px gray;
+        border-bottom: dotted 1px
+    }
+
+    .cs-styled-heading__content{
+        font-size: 2rem;
+        line-height: 1;
+        color: #704121 /*#ca7243*/
+    }
+
+    .cs-fp{
+        display: block;
+        padding: 0 0;
+        text-align: center;
+        font-size: 1.35rem;
+        line-height: 1.25;
+        /* color: #704121 /*#ca7243*/
+    }
+
+    .cs-banner-inner-box .cs-banner-inner--center {
+        width: 88vw;
+        font-size: 1.15rem;
+        line-height: 0.9;
+    }
+
+    .cs-banner-inner-box .cs-banner-inner--center {
+        width: 80vw;
+    }
+    .cs-inner-text--centered {;
+        margin: 0 auto;
+        font-size: 1.15rem;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .cs-banner-inner-box .cs-banner-inner--left svg,
+    .cs-banner-inner-box .cs-banner-inner--right svg {
+        width: 75px;
+        height: 75px;
+        fill: white;
+    }
+    .cs-banner-inner-box .cs-banner-inner--left svg {
+    }
+    .cs-page-title {
+        font-size: 1.5rem;
+        font-weight: 700;
+        /*letter-spacing: 3px;
+        border-bottom: dotted 1px #704121;
+        border-top: dotted 1px #704121;
+        background-color: #7041211f;
+        color: #704121;
+        padding-left: 1.5rem;
+        text-transform: uppercase;*/
+    }
+    .cs-page-title p,
+    .cs-main-content-box p{
+        font-size: 1.25rem;
+        font-weight: 400;
+    }
+}
+
+section#block-25{
+    h3{
+        background-color: rgba(69, 69, 69, 0.1215686275) !important;
+        border-bottom: dotted 1px #454545 !important;
+        border-top: dotted 1px #454545 !important;
+    }
+}
+
+/*
+It's your natural right.
+And you will learn them all when ready.
+
+Besides, how is work treating you?
+UBS offers free training programs and career advancement plans; you should take advantage of those & grow. *The Drive should be there...* that is what takes you up & on - _even when it gets too difficult , dark or rough_. Without the Drive to advance, man would still be in the Stone Age. That doesn't mean your life is tied to UBS Career but *WE ALWAYS STRIVE TO EXCEL* even in small things, for a small time... because Excellence, Growth, and Advancement is the Goal - *one step at a time...* _and what we already have, where we are is our stepping stone; a propeller to move us to the next level/phase_. Yes, it may sometimes get really tough but, then again: *TOUGH TIMES DON'T LAST - TOUGH PEOPLE DO!!!*. _*"Keeping at it "*_ is all that matters. *WE TAKE CHALLENGES!!! CHALLENGES DON'T TAKE US!!!* _remember that always..._ *GROWTH SIMPLY ===> _HOW MUCH WE  CONQUER OUR CHALLENGES -- GAIN CONTROL OVER THE FORCE AGAINST US, WITH  US & WITHIN US -- MASTER & GOVERN OURSELVES TO BE ABLE TO MASTER & GOVERN ALL THINGS ELSE!_*
+
+
+
+It's your natural right.
+And you will learn them all when ready.
+Besides, how is work treating you?
+UBS offers free training programs and career advancement plans; you should take advantage of those & grow.
+The Drive should be there...* that is what takes you up & on - _even when it gets too difficult, dark or rough_.
+Without the Drive to advance, man would still be in the Stone Age. That doesn't mean your life is tied to UBS Career but
+*WE ALWAYS STRIVE TO EXCEL* even in small things, for a small time...
+because Excellence, Growth, and Advancement is the Goal - *one step at a time...* _
+and what we already have, where we are is our stepping stone; a propeller to move us to the next level/phase_.
+Yes, it may sometimes get really tough but, then again: *TOUGH TIMES DON'T LAST - TOUGH PEOPLE DO!!!*.
+_*"Keeping at it "*_ is all that matters. *WE TAKE CHALLENGES!!! CHALLENGES DON'T TAKE US!!!* _remember that always..._
+*GROWTH SIMPLY ===> _HOW MUCH WE  CONQUER OUR CHALLENGES -- GAIN CONTROL OVER THE FORCE AGAINST US, WITH  US & WITHIN US --
+MASTER & GOVERN OURSELVES TO BE ABLE TO MASTER & GOVERN ALL THINGS ELSE!_*
+ */
